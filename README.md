@@ -2,4 +2,4 @@
 
 Проектная работа Яндекс Практикума.
 
-https://github.com/rybixinaa-rgb/zakrivayuschiy-teg-ad
+https://github.com/sofeee802/zakrivayuschiy-teg-ad.git
